@@ -1,0 +1,9 @@
+```gitignore
+venv/
+__pycache__/
+*.pyc
+.env
+models/*.keras
+data/EuroSAT_RGB/
+.idea
+.ipynb_checkpoints/
